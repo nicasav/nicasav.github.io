@@ -1,0 +1,43 @@
+{
+ "live": [
+  {"id":"fakeout","bg":"#5a35d8","fg":"#ffffff","ios":"6837982838","shot":"fakeout.jpg",
+   "tr":["Fakeout","Parti oyunu","Tek telefonla oynanan 11 parti oyunu.","Aranızdaki sahtekârı bulun, telefonu alnınıza koyup kelimeyi tahmin edin ya da vampiri yakalayın. Telefon elden ele dolaşır, herkes oyunun içinde kalır."],
+   "en":["Fakeout","Party game","11 party games on a single phone.","Find the imposter among you, guess the word on your forehead or catch the vampire. Pass the phone around and everyone stays in the game."]},
+  {"id":"meowtori","bg":"#e3d2fb","fg":"#2c1b4d","ios":"6837837275","android":"com.meowtori.app","shot":"meowtori-{l}.jpg",
+   "tr":["MeowTori","Bulmaca oyunu","Her sayının bir kedi yüzü olduğu mantık bulmacası.","Tekrar eden kedileri uyutarak tahtayı çöz. Kazandıklarınla kedilerini besle, giydir ve yavrularını büyüt. Her gün yeni bir bulmaca var."],
+   "en":["MeowTori","Puzzle game","A logic puzzle where every number is a cat face.","Put the repeating cats to sleep to solve the board. Use what you earn to feed and dress your cats and raise their kittens. There is a new puzzle every day."]},
+  {"id":"pawhaven","bg":"#bdec74","fg":"#1d3307","ios":"6840447343","site":"pawhaven/","shot":"pawhaven-{l}.jpg",
+   "tr":["Paw Haven","İşletme oyunu","Kendi hayvan barınağını kur ve yönet.","Hayvanlara mama, su ve oyuncak taşı, iyileştir ve yeni ailelerine kavuştur. Her sahiplendirme barınağını büyütür."],
+   "en":["Paw Haven","Tycoon game","Build and run your own animal shelter.","Bring the pets food, water and toys, nurse them back to health and find them new families. Every adoption helps your shelter grow."]},
+  {"id":"minikdostlar","bg":"#8ed8f8","fg":"#0b2f45","ios":"6840673988","site":"minikdostlar/","shot":"minikdostlar-{l}.jpg","wide":true,
+   "tr":["Minik Dostlar","Çocuk oyunu","2-6 yaş için, okuma bilmeden oynanan eğitici oyunlar.","Sayma, yapboz, ilk kelimeler, harfler ve uyku vakti. Çocuk kaybetmeden oynar, ebeveyn haftalık raporda neler yaptığını görür."],
+   "en":["Little Pals","Kids' game","Learning games for ages 2 to 6, no reading needed.","Counting, jigsaws, first words, letters and bedtime. Children play without ever losing, and parents see what they did in a weekly report."]},
+  {"id":"reset365","bg":"#ff7a59","fg":"#2b0d05","ios":"6840571812","site":"reset365/","shot":"reset365-{l}.jpg",
+   "tr":["Reset365","Hedef takibi","Yıllık hedefini küçük parçalara böl ve birer birer bitir.","100 film, 30 kitap ya da 500 km: hedefini koy, ilerledikçe panodan bir kare düş. Uygulama haftada ne kadar ilerlemen gerektiğini söyler."],
+   "en":["Reset365","Goal tracker","Break your yearly goal into small pieces and finish them one by one.","100 movies, 30 books or 500 km: set a goal and clear a square each time you make progress. The app tells you how much you need per week."]},
+  {"id":"ayahscroll","bg":"#0f3540","fg":"#ffffff","ios":"6837981819","shot":"ayahscroll.jpg",
+   "tr":["Ayah Scroll","Kur'an uygulaması","Kur'an'ı ekranı kaydırarak ayet ayet oku ve dinle.","Her ekranda bir ayet, meali ve tilaveti. Hatim planı günlük payını hesaplar, kaldığın yerden devam edersin."],
+   "en":["Ayah Scroll","Quran app","Read and listen to the Quran one ayah at a time.","Each screen shows one verse with its translation and recitation. A khatm plan works out your daily portion, and you continue where you left off."]}
+ ],
+ "games": [
+  {"id":"tombala","tr":["Tombala","Yılbaşı gecelerinin klasiği, sevimli komşulara karşı."],"en":["Tombala","The classic Turkish New Year's Eve number game."]},
+  {"id":"sondelil","tr":["Son Delil","İpuçlarını topla, şüphelileri sorgula, katili kanıtla yakala."],"en":["Son Delil","Collect clues, question suspects and prove who did it."]},
+  {"id":"duotrio","tr":["DuoTrio","Aynı telefonda 2-3 kişinin karşılıklı oynadığı oyunlar."],"en":["DuoTrio","Games for two or three players sharing one phone."]},
+  {"id":"tikirtikir","tr":["Tıkır Tıkır","Bantları döşe, makineleri diz, oyuncak fabrikanı işlet."],"en":["Tickworks","Lay belts, line up machines and run a toy factory."]},
+  {"id":"eyebreaker","tr":["Eyebreaker","Işık kürelerini sektirerek kâbusları kırdığın aksiyon oyunu."],"en":["Eyebreaker","Bounce orbs of light to break nightmares."]},
+  {"id":"hushhotel","tr":["Hush Hotel","Korku: otel koridorunda değişen şeyi bul, sessiz kal."],"en":["Hush Hotel","Horror: spot what changed in the hotel hallway and stay silent."]},
+  {"id":"sonsefer","tr":["Son Sefer","Korku: haritada olmayan metro istasyonundan çıkış yolunu bul."],"en":["Son Sefer","Horror: find your way out of a metro station that is on no map."]},
+  {"id":"zarjokeri","tr":["Zar Jokeri","Zar at, jokerlerle kuralları değiştir, puanı katla."],"en":["Zar Jokeri","Roll dice, bend the rules with jokers and multiply your score."]},
+  {"id":"mutfakkaosu","tr":["Mutfak Kaosu","Doğra, pişir ve siparişleri süre bitmeden yetiştir."],"en":["Mutfak Kaosu","Chop, cook and serve every order before time runs out."]},
+  {"id":"quiltcat","tr":["Kırkyama","Her gün yeni küçük bulmacalar; her biri yorganda bir yama."],"en":["Quilt Cat","Small new puzzles every day, each one a patch on a quilt."]},
+  {"id":"yanki","tr":["Yankı Döngüsü","Kendi geçmişinle birlikte çözdüğün zaman bulmacası."],"en":["Yankı Döngüsü","A time puzzle you solve together with your past selves."]},
+  {"id":"yilan","tr":["Yılan Okçular","Her halkası ok atan bir yılanla hayatta kal."],"en":["Snake Archers","Survive with a snake whose every segment is an archer."]},
+  {"id":"asansor","tr":["Asansör Ustası","Asansörleri yönet, yolcuları sabırları tükenmeden ulaştır."],"en":["Elevator Boss","Run the lifts and get everyone there before they lose patience."]},
+  {"id":"squeegee","tr":["Skyscraper Squeegee","Gökdelen camlarını kat kat temizlediğin rahatlatıcı oyun."],"en":["Skyscraper Squeegee","A relaxing game about cleaning a skyscraper floor by floor."]}
+ ],
+ "apps": [
+  {"id":"pervane","tr":["Pervane","Drone (İHA) ehliyeti sınavına hazırlık soruları."],"en":["Pervane","Practice questions for the Turkish drone licence exam."]},
+  {"id":"nusha","tr":["Nüsha","Ayrı yaşayan ebeveynler için nafaka, masraf ve teslim defteri."],"en":["Nüsha","A record of support payments, costs and handovers for separated parents."]},
+  {"id":"kasasensin","tr":["Kasa Sensin","Kumarı ve bahsi bırakmak isteyenler için günlük destek."],"en":["Kasa Sensin","Daily support for people who want to quit gambling."]}
+ ]
+}
