@@ -161,6 +161,66 @@
     "Practice questions for the Turkish drone licence exam.",
     "Built on the rules in force since 30 July 2026. Every regulation answer shows its article, and questions you miss come back the same day."
    ]
+  },
+  {
+   "id": "tikirtikir",
+   "bg": "#b93c28",
+   "fg": "#ffffff",
+   "ios": "6846400320",
+   "site": "tikirtikir/",
+   "shot": "tikirtikir-{l}.jpg",
+   "tr": [
+    "Tıkır Tıkır",
+    "Fabrika oyunu",
+    "Bantları döşe, makineleri diz, oyuncak fabrikanı işlet.",
+    "Kütük ve cevher topla, bantlarla taşı, oyuncağa çevir ve kasabanın çocuklarına gönder. Çalışan makineler ritimli notalar çalar."
+   ],
+   "en": [
+    "Tickworks",
+    "Factory game",
+    "Lay belts, line up machines and run a toy factory.",
+    "Gather logs and ore, move them on belts and turn them into toys for the town's kids. Working machines play notes in rhythm."
+   ]
+  },
+  {
+   "id": "zarjokeri",
+   "bg": "#17523b",
+   "fg": "#ffffff",
+   "ios": "6845759710",
+   "site": "zarjokeri/",
+   "shot": "zarjokeri-{l}.jpg",
+   "tr": [
+    "Zar Jokeri",
+    "Zar oyunu",
+    "Zar at, jokerlerle kuralları değiştir, puanı katla.",
+    "Beş zar at, beğendiklerini tut, kalanları tekrar at. 70'ten fazla jokerle kuralları bük ve patronları yen."
+   ],
+   "en": [
+    "Zar Jokeri",
+    "Dice roguelike",
+    "Roll dice, bend the rules with jokers and multiply your score.",
+    "Roll five dice, hold the ones you like and reroll the rest. Bend the rules with 70+ jokers and beat the bosses."
+   ]
+  },
+  {
+   "id": "kasasensin",
+   "bg": "#1c3fb0",
+   "fg": "#ffffff",
+   "ios": "6850766096",
+   "site": "kasasensin/",
+   "shot": "kasasensin-{l}.jpg",
+   "tr": [
+    "Kasa Sensin",
+    "Destek uygulaması",
+    "Kumarı ve bahsi bırakmak isteyenler için günlük destek.",
+    "Bahissiz geçen her gün sahiline bir parça ekler. İçinde gerçek ya da sanal kumar yoktur, bahis reklamı da yoktur."
+   ],
+   "en": [
+    "Kasa Sensin",
+    "Support app",
+    "Daily support for people who want to quit gambling.",
+    "Every bet-free day adds something to your beach. There is no gambling in it, real or simulated, and no betting ads."
+   ]
   }
  ],
  "games": [
@@ -198,17 +258,6 @@
    ]
   },
   {
-   "id": "tikirtikir",
-   "tr": [
-    "Tıkır Tıkır",
-    "Bantları döşe, makineleri diz, oyuncak fabrikanı işlet."
-   ],
-   "en": [
-    "Tickworks",
-    "Lay belts, line up machines and run a toy factory."
-   ]
-  },
-  {
    "id": "hushhotel",
    "tr": [
     "Hush Hotel",
@@ -228,17 +277,6 @@
    "en": [
     "Son Sefer",
     "Horror: find your way out of a metro station that is on no map."
-   ]
-  },
-  {
-   "id": "zarjokeri",
-   "tr": [
-    "Zar Jokeri",
-    "Zar at, jokerlerle kuralları değiştir, puanı katla."
-   ],
-   "en": [
-    "Zar Jokeri",
-    "Roll dice, bend the rules with jokers and multiply your score."
    ]
   },
   {
@@ -318,17 +356,6 @@
    "en": [
     "Nüsha",
     "A record of support payments, costs and handovers for separated parents."
-   ]
-  },
-  {
-   "id": "kasasensin",
-   "tr": [
-    "Kasa Sensin",
-    "Kumarı ve bahsi bırakmak isteyenler için günlük destek."
-   ],
-   "en": [
-    "Kasa Sensin",
-    "Daily support for people who want to quit gambling."
    ]
   }
  ]
