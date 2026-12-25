@@ -141,6 +141,26 @@
     "Bounce orbs of light to break nightmares.",
     "Bounce orbs off the walls and break the nightmares. Pick new orbs as you go, meld them together and take down the bosses."
    ]
+  },
+  {
+   "id": "pervane",
+   "bg": "#a80f63",
+   "fg": "#ffffff",
+   "ios": "6850765703",
+   "site": "pervane/",
+   "shot": "pervane-{l}.jpg",
+   "tr": [
+    "Pervane",
+    "Sınav hazırlığı",
+    "Drone (İHA) ehliyeti sınavına hazırlık soruları.",
+    "Sorular 30 Temmuz 2026'da değişen kurallara göre hazırlandı. Her mevzuat cevabında dayandığı madde yazar, bilemediğin sorular aynı gün geri gelir."
+   ],
+   "en": [
+    "Pervane",
+    "Exam prep",
+    "Practice questions for the Turkish drone licence exam.",
+    "Built on the rules in force since 30 July 2026. Every regulation answer shows its article, and questions you miss come back the same day."
+   ]
   }
  ],
  "games": [
@@ -289,17 +309,6 @@
   }
  ],
  "apps": [
-  {
-   "id": "pervane",
-   "tr": [
-    "Pervane",
-    "Drone (İHA) ehliyeti sınavına hazırlık soruları."
-   ],
-   "en": [
-    "Pervane",
-    "Practice questions for the Turkish drone licence exam."
-   ]
-  },
   {
    "id": "nusha",
    "tr": [
