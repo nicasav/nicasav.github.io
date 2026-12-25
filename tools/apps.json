@@ -17,7 +17,8 @@
     "Party game",
     "11 party games on a single phone.",
     "Find the imposter among you, guess the word on your forehead or catch the vampire. Pass the phone around and everyone stays in the game."
-   ]
+   ],
+   "site": "fakeout/"
   },
   {
    "id": "meowtori",
@@ -37,7 +38,8 @@
     "Puzzle game",
     "A logic puzzle where every number is a cat face.",
     "Put the repeating cats to sleep to solve the board. Use what you earn to feed and dress your cats and raise their kittens. There is a new puzzle every day."
-   ]
+   ],
+   "site": "meowtori/"
   },
   {
    "id": "pawhaven",
@@ -117,7 +119,8 @@
     "Quran app",
     "Read and listen to the Quran one ayah at a time.",
     "Each screen shows one verse with its translation and recitation. A khatm plan works out your daily portion, and you continue where you left off."
-   ]
+   ],
+   "site": "ayahscroll/"
   },
   {
    "id": "eyebreaker",
