@@ -261,6 +261,126 @@
     "Small new puzzles every day, each one a patch on a quilt.",
     "Solve twelve small puzzles every day; each one sews a patch onto the quilt. Finish them all and the cat curls up under it."
    ]
+  },
+  {
+   "id": "mutfakkaosu",
+   "bg": "#5a3427",
+   "fg": "#ffffff",
+   "ios": "6846244673",
+   "site": "mutfakkaosu/",
+   "shot": "mutfakkaosu-{l}.jpg",
+   "tr": [
+    "Mutfak Kaosu",
+    "Yemek oyunu",
+    "Doğra, pişir ve siparişleri süre bitmeden yetiştir.",
+    "Malzemeleri doğra, pişir, tabağa koy ve müşteriye yetiştir. Yeni mutfaklar açıldıkça siparişler hızlanır."
+   ],
+   "en": [
+    "Order Overload",
+    "Cooking game",
+    "Chop, cook and serve every order before time runs out.",
+    "Chop, cook and plate the food, then get it to the guest in time. Orders come faster as new kitchens open."
+   ]
+  },
+  {
+   "id": "asansor",
+   "bg": "#f3e6c8",
+   "fg": "#2b2622",
+   "ios": "6845752549",
+   "site": "asansorustasi/",
+   "shot": "asansor-{l}.jpg",
+   "tr": [
+    "Asansör Ustası",
+    "Yönetim oyunu",
+    "Asansörleri yönet, yolcuları sabırları tükenmeden ulaştır.",
+    "Bir binanın asansörlerini sen sürüyorsun. Kimin nereye gideceğine bak, yolu planla ve kimseyi bekletme."
+   ],
+   "en": [
+    "Elevator Duty",
+    "Management game",
+    "Run the lifts and get everyone there before they lose patience.",
+    "You drive the lifts of a whole building. See who is going where, plan the route and keep nobody waiting."
+   ]
+  },
+  {
+   "id": "yanki",
+   "bg": "#101b3a",
+   "fg": "#ffffff",
+   "ios": "6845715865",
+   "site": "yankidongusu/",
+   "shot": "yanki-{l}.jpg",
+   "tr": [
+    "Yankı Döngüsü",
+    "Bulmaca",
+    "Kendi geçmişinle birlikte çözdüğün zaman bulmacası.",
+    "Zamanı başa sar, önceki turdaki kendin aynı hareketleri tekrar etsin. Kapıları birlikte açıp çıkışa ulaşın."
+   ],
+   "en": [
+    "Team of Me",
+    "Puzzle",
+    "A time puzzle you solve together with your past selves.",
+    "Rewind time and your earlier self repeats every move. Open the doors together and reach the exit."
+   ]
+  },
+  {
+   "id": "squeegee",
+   "bg": "#bfe3f7",
+   "fg": "#12324a",
+   "ios": "6849358438",
+   "site": "skyscrapersqueegee/",
+   "shot": "squeegee-{l}.jpg",
+   "tr": [
+    "Pırıl Pırıl: Gökdelen Camları",
+    "Rahatlatıcı oyun",
+    "Gökdelen camlarını kat kat temizlediğin rahatlatıcı oyun.",
+    "Gökdelenin camlarını köpükle, sil ve arkasında ne olduğunu gör. Kat kat yukarı çık."
+   ],
+   "en": [
+    "Skyscraper Squeegee",
+    "Relaxing game",
+    "A relaxing game about cleaning a skyscraper floor by floor.",
+    "Foam and wipe the windows of a skyscraper and see what is behind them. Work your way up, floor by floor."
+   ]
+  },
+  {
+   "id": "hushhotel",
+   "bg": "#2b2118",
+   "fg": "#f4e8d0",
+   "ios": "6845574963",
+   "site": "hushhotel/",
+   "shot": "hushhotel-{l}.jpg",
+   "tr": [
+    "Hush Hotel",
+    "Korku",
+    "Otel koridorunda değişen şeyi bul, sessiz kal.",
+    "Koridoru ezberle. Bir şey değiştiyse geri dön, değişmediyse yürü. Bazen de hiç ses çıkarma."
+   ],
+   "en": [
+    "Hush Hotel",
+    "Horror",
+    "Spot what changed in the hotel hallway and stay silent.",
+    "Learn the hallway by heart. If something changed, turn back; if not, walk on. And sometimes, make no sound."
+   ]
+  },
+  {
+   "id": "sonsefer",
+   "bg": "#1c2430",
+   "fg": "#f2ead8",
+   "ios": "6845958579",
+   "site": "sonsefer/",
+   "shot": "sonsefer-{l}.jpg",
+   "tr": [
+    "Son Sefer",
+    "Korku",
+    "Haritada olmayan metro istasyonundan çıkış yolunu bul.",
+    "Gece yarısı, haritada olmayan bir metro istasyonundasın. Yanlış olan şeyi fark et ve çıkışı bul."
+   ],
+   "en": [
+    "Last Train",
+    "Horror",
+    "Find your way out of a metro station that is on no map.",
+    "It is midnight and you are in a metro station that is on no map. Notice what is wrong and find the way out."
+   ]
   }
  ],
  "games": [
@@ -287,50 +407,6 @@
    ]
   },
   {
-   "id": "hushhotel",
-   "tr": [
-    "Hush Hotel",
-    "Korku: otel koridorunda değişen şeyi bul, sessiz kal."
-   ],
-   "en": [
-    "Hush Hotel",
-    "Horror: spot what changed in the hotel hallway and stay silent."
-   ]
-  },
-  {
-   "id": "sonsefer",
-   "tr": [
-    "Son Sefer",
-    "Korku: haritada olmayan metro istasyonundan çıkış yolunu bul."
-   ],
-   "en": [
-    "Son Sefer",
-    "Horror: find your way out of a metro station that is on no map."
-   ]
-  },
-  {
-   "id": "mutfakkaosu",
-   "tr": [
-    "Mutfak Kaosu",
-    "Doğra, pişir ve siparişleri süre bitmeden yetiştir."
-   ],
-   "en": [
-    "Mutfak Kaosu",
-    "Chop, cook and serve every order before time runs out."
-   ]
-  },
-  {
-   "id": "yanki",
-   "tr": [
-    "Yankı Döngüsü",
-    "Kendi geçmişinle birlikte çözdüğün zaman bulmacası."
-   ],
-   "en": [
-    "Yankı Döngüsü",
-    "A time puzzle you solve together with your past selves."
-   ]
-  },
-  {
    "id": "yilan",
    "tr": [
     "Yılan Okçular",
@@ -339,28 +415,6 @@
    "en": [
     "Snake Archers",
     "Survive with a snake whose every segment is an archer."
-   ]
-  },
-  {
-   "id": "asansor",
-   "tr": [
-    "Asansör Ustası",
-    "Asansörleri yönet, yolcuları sabırları tükenmeden ulaştır."
-   ],
-   "en": [
-    "Elevator Boss",
-    "Run the lifts and get everyone there before they lose patience."
-   ]
-  },
-  {
-   "id": "squeegee",
-   "tr": [
-    "Skyscraper Squeegee",
-    "Gökdelen camlarını kat kat temizlediğin rahatlatıcı oyun."
-   ],
-   "en": [
-    "Skyscraper Squeegee",
-    "A relaxing game about cleaning a skyscraper floor by floor."
    ]
   }
  ],
