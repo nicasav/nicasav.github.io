@@ -221,6 +221,46 @@
     "Daily support for people who want to quit gambling.",
     "Every bet-free day adds something to your beach. There is no gambling in it, real or simulated, and no betting ads."
    ]
+  },
+  {
+   "id": "duotrio",
+   "bg": "#201b45",
+   "fg": "#ffffff",
+   "ios": "6846728825",
+   "site": "duotrio/",
+   "shot": "duotrio-{l}.jpg",
+   "tr": [
+    "DuoTrio",
+    "Aynı telefonda oyunlar",
+    "Aynı telefonda 2-3 kişinin karşılıklı oynadığı oyunlar.",
+    "İki ya da üç kişi telefonun etrafına oturun. Refleks, satranç, tavla ve tank oyunlarında kapışın, turnuva yapıp şampiyonu bulun."
+   ],
+   "en": [
+    "DuoTrio",
+    "Same-phone games",
+    "Games for two or three players sharing one phone.",
+    "Two or three players sit around one phone. Compete in reflex, chess, backgammon and tank games, then play a tournament to find the champion."
+   ]
+  },
+  {
+   "id": "quiltcat",
+   "bg": "#fbd0d5",
+   "fg": "#4a2140",
+   "ios": "6850766395",
+   "site": "quiltcat/",
+   "shot": "quiltcat-{l}.jpg",
+   "tr": [
+    "Kırkyama",
+    "Günlük bulmaca",
+    "Her gün yeni küçük bulmacalar; her biri yorganda bir yama.",
+    "Her gün on iki küçük bulmaca çöz, her biri yorgana bir parça diker. Hepsi bitince kedi yorganın altında uyur."
+   ],
+   "en": [
+    "Quilt Cat",
+    "Daily puzzles",
+    "Small new puzzles every day, each one a patch on a quilt.",
+    "Solve twelve small puzzles every day; each one sews a patch onto the quilt. Finish them all and the cat curls up under it."
+   ]
   }
  ],
  "games": [
@@ -244,17 +284,6 @@
    "en": [
     "Son Delil",
     "Collect clues, question suspects and prove who did it."
-   ]
-  },
-  {
-   "id": "duotrio",
-   "tr": [
-    "DuoTrio",
-    "Aynı telefonda 2-3 kişinin karşılıklı oynadığı oyunlar."
-   ],
-   "en": [
-    "DuoTrio",
-    "Games for two or three players sharing one phone."
    ]
   },
   {
@@ -288,17 +317,6 @@
    "en": [
     "Mutfak Kaosu",
     "Chop, cook and serve every order before time runs out."
-   ]
-  },
-  {
-   "id": "quiltcat",
-   "tr": [
-    "Kırkyama",
-    "Her gün yeni küçük bulmacalar; her biri yorganda bir yama."
-   ],
-   "en": [
-    "Quilt Cat",
-    "Small new puzzles every day, each one a patch on a quilt."
    ]
   },
   {
